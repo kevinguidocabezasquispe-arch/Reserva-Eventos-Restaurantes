@@ -47,3 +47,237 @@ a {
     color-scheme: dark;
   }
 }
+
+/* ÁTOMO: BOTÓN REUTILIZABLE */
+
+.boton {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.boton--principal {
+  background-color: #481080;
+  color: white;
+}
+
+.boton--principal:hover {
+  background-color: #6420a5;
+}
+
+.boton--secundario {
+  background-color: #eee5f8;
+  color: #481080;
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* MOLECULA: TARJETA DE RESTAURANTE */
+
+.tarjeta-restaurante {
+  width: 100%;
+  max-width: 340px;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta-restaurante__imagen {
+  height: 190px;
+  position: relative;
+  background: linear-gradient(135deg, #ddd, #aaa);
+  background-size: cover;
+  background-position: center;
+}
+
+.tarjeta-restaurante__precio {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #481080;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.tarjeta-restaurante__favorito {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  color: #ed2858;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.tarjeta-restaurante__contenido {
+  padding: 15px;
+}
+
+.tarjeta-restaurante__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tarjeta-restaurante__encabezado h3 {
+  font-size: 17px;
+  color: #25212b;
+}
+
+.tarjeta-restaurante__encabezado span {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tarjeta-restaurante__contenido p {
+  color: #777;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.tarjeta-restaurante .boton {
+  width: 100%;
+}
+
+/* ORGANISMO: SECCION DE RESTAURANTES */
+
+.seccion-restaurantes {
+  width: 100%;
+  padding: 25px 0;
+}
+
+.seccion-restaurantes__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.seccion-restaurantes__encabezado h2 {
+  font-size: 24px;
+  color: #25212b;
+}
+
+.seccion-restaurantes__encabezado a {
+  color: #481080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.seccion-restaurantes__lista {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(260px, 1fr)
+  );
+  gap: 22px;
+}
+
+/* PAGINA PRINCIPAL */
+
+.pagina-inicio {
+  min-height: 100vh;
+  background: #faf9fc;
+  padding: 25px 5%;
+  font-family: Arial, sans-serif;
+}
+
+/* ENCABEZADO */
+
+.encabezado-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  color: #481080;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #b45acb;
+}
+
+.encabezado-principal nav {
+  display: flex;
+  gap: 30px;
+}
+
+.encabezado-principal nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.usuario {
+  color: #481080;
+  font-weight: bold;
+}
+
+/* PRESENTACION */
+
+.bienvenida {
+  padding: 55px 0 35px;
+}
+
+.bienvenida-etiqueta {
+  color: #8c45b5;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.bienvenida h1 {
+  color: #261238;
+  font-size: clamp(30px, 5vw, 48px);
+  max-width: 650px;
+  margin: 15px 0;
+}
+
+.bienvenida > p:last-child {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 600px) {
+  .encabezado-principal {
+    flex-wrap: wrap;
+  }
+
+  .encabezado-principal nav {
+    gap: 15px;
+  }
+
+  .usuario {
+    display: none;
+  }
+
+  .bienvenida {
+    padding: 35px 0 20px;
+  }
+}
+
