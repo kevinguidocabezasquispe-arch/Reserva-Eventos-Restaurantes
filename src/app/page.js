@@ -1,24 +1,28 @@
 
 import SeccionRestaurantes from "@/componentes/organismos/SeccionRestaurantes";
+import SeccionEventos from "@/componentes/organismos/SeccionEventos";
+
 import restaurantes from "@/datos/restaurantes";
+import eventos from "@/datos/eventos";
 
 export default function Inicio() {
   return (
     <main className="pagina-inicio">
 
-      {/* ENCABEZADO */}
       <header className="encabezado-principal">
-        <h2 className="logo">Reserva<span>Ya</span></h2>
+        <h2 className="logo">
+          Reserva<span>Ya</span>
+        </h2>
 
         <nav>
           <a href="/">Inicio</a>
           <a href="#restaurantes">Restaurantes</a>
+          <a href="#deportes">Eventos</a>
         </nav>
 
         <span className="usuario">¡Bienvenido!</span>
       </header>
 
-      {/* PRESENTACIÓN */}
       <section className="bienvenida">
         <p className="bienvenida-etiqueta">
           DESCUBRE NUEVAS EXPERIENCIAS
@@ -35,10 +39,11 @@ export default function Inicio() {
         </p>
       </section>
 
-      {/* CATÁLOGO DE RESTAURANTES */}
       <div id="restaurantes">
         <SeccionRestaurantes restaurantes={restaurantes} />
       </div>
+
+      <SeccionEventos eventos={eventos} />
 
     </main>
   );

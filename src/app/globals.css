@@ -281,3 +281,157 @@ a {
   }
 }
 
+/* =================================
+   MOLECULA: TARJETA DE EVENTOS
+================================= */
+
+.tarjeta-evento {
+  width: 100%;
+  max-width: 340px;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #eeeeee;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-evento:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-evento__imagen {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+  background: #e9e2f2;
+}
+
+.tarjeta-evento__imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tarjeta-evento__precio {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #481080;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.tarjeta-evento__favorito {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  color: #ed2858;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.tarjeta-evento__contenido {
+  padding: 15px;
+}
+
+.tarjeta-evento__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.tarjeta-evento__encabezado h3 {
+  color: #25212b;
+  font-size: 16px;
+  margin: 0;
+}
+
+.tarjeta-evento__encabezado span {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tarjeta-evento__contenido p {
+  color: #777;
+  font-size: 13px;
+  margin: 13px 0;
+}
+
+.tarjeta-evento__informacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #666;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.tarjeta-evento .boton {
+  width: 100%;
+}
+
+/* =================================
+   ORGANISMO: SECCION DE EVENTOS
+================================= */
+
+.seccion-eventos {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.grupo-eventos {
+  margin-bottom: 45px;
+}
+
+.grupo-eventos__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.grupo-eventos__encabezado h2 {
+  color: #25212b;
+  font-size: 24px;
+  margin: 0;
+}
+
+.grupo-eventos__encabezado a {
+  color: #481080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.grupo-eventos__lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Adaptación básica para pantallas medianas */
+
+@media (max-width: 900px) {
+  .grupo-eventos__lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grupo-eventos__lista {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-evento {
+    max-width: 100%;
+  }
+}
+
