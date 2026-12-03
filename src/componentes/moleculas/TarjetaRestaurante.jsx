@@ -1,7 +1,8 @@
 
-import Boton from "../atomos/Boton";
+import Link from "next/link";
 
 export default function TarjetaRestaurante({
+  id,
   nombre,
   direccion,
   precio,
@@ -43,9 +44,12 @@ export default function TarjetaRestaurante({
 
         <p>📍 {direccion}</p>
 
-        <Boton variante="principal">
+        <Link
+          href={`/restaurantes/${id}`}
+          className="boton boton--principal"
+        >
           Reservar ahora
-        </Boton>
+        </Link>
 
       </div>
     </article>

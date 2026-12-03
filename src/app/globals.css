@@ -281,3 +281,1785 @@ a {
   }
 }
 
+/* ==========================================
+   DETALLES DEL RESTAURANTE
+========================================== */
+
+.detalle-restaurante {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #24212a;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.detalle-restaurante__portada {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  overflow: hidden;
+  background: #eee8f4;
+}
+
+.detalle-restaurante__portada img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.detalle-restaurante__volver {
+  position: absolute;
+  top: 22px;
+  left: 25px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #32105c;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 25px;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.detalle-restaurante__contador {
+  position: absolute;
+  bottom: 20px;
+  right: 25px;
+  background: white;
+  color: #481080;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* CONTENIDO */
+
+.detalle-restaurante__contenido {
+  width: min(1100px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 28px 0 50px;
+}
+
+.detalle-restaurante__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.detalle-restaurante__encabezado h1 {
+  font-size: 28px;
+  margin: 0 0 12px;
+  color: #25212b;
+}
+
+.detalle-restaurante__encabezado p {
+  color: #777;
+  font-size: 15px;
+}
+
+.detalle-restaurante__encabezado strong {
+  color: #481080;
+  font-size: 23px;
+}
+
+/* ACCIONES */
+
+.detalle-restaurante__acciones {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.detalle-restaurante__acciones button {
+  border: 1px solid #e6e1eb;
+  background: white;
+  color: #481080;
+  border-radius: 9px;
+  padding: 10px 17px;
+  cursor: pointer;
+}
+
+.detalle-restaurante__acciones span {
+  color: #777;
+  font-size: 14px;
+}
+
+/* RESERVA */
+
+.detalle-restaurante__reserva {
+  max-width: 750px;
+  margin-top: 28px;
+}
+
+.detalle-restaurante__selector {
+  margin-bottom: 25px;
+}
+
+.detalle-restaurante__selector label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.detalle-restaurante__personas {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.detalle-restaurante__personas button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 9px;
+  color: #481080;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.detalle-restaurante__selector input {
+  width: 100%;
+  max-width: 350px;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  font: inherit;
+}
+
+/* ALMUERZO Y CENA */
+
+.detalle-restaurante__comidas {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.detalle-restaurante__comidas button {
+  flex: 1;
+  padding: 13px;
+  background: white;
+  color: #481080;
+  border: 1px solid #481080;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.detalle-restaurante__comidas button.activo {
+  background: #481080;
+  color: white;
+}
+
+/* HORARIOS */
+
+.detalle-restaurante__reserva h3 {
+  margin: 25px 0 15px;
+}
+
+.detalle-restaurante__horarios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.detalle-restaurante__horarios button {
+  padding: 14px 8px;
+  border: none;
+  background: #481080;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.detalle-restaurante__horarios button:hover,
+.detalle-restaurante__horarios button.seleccionado {
+  background: #e9dafa;
+  color: #481080;
+}
+
+/* CONTINUAR */
+
+.detalle-restaurante__continuar {
+  width: 100%;
+  padding: 16px;
+  margin-top: 28px;
+  background: #481080;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detalle-restaurante__continuar:disabled {
+  background: #b9a8c9;
+  cursor: not-allowed;
+}
+
+/* RESUMEN */
+
+.detalle-restaurante__resumen {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f7f2fc;
+  border-radius: 12px;
+}
+
+/* ==========================================
+   ADAPTACIÓN PARA CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+  .detalle-restaurante__portada {
+    height: 270px;
+  }
+
+  .detalle-restaurante__contenido {
+    width: calc(100% - 32px);
+    padding-top: 20px;
+  }
+
+  .detalle-restaurante__encabezado {
+    align-items: flex-start;
+  }
+
+  .detalle-restaurante__encabezado h1 {
+    font-size: 21px;
+  }
+
+  .detalle-restaurante__encabezado strong {
+    font-size: 18px;
+  }
+
+  .detalle-restaurante__acciones {
+    gap: 8px;
+  }
+
+  .detalle-restaurante__horarios {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .detalle-restaurante__horarios button {
+    padding: 13px 4px;
+    font-size: 13px;
+  }
+
+  .detalle-restaurante__personas {
+    justify-content: space-between;
+  }
+}
+
+/* =========================================
+   APLICACION MOVIL - RESERVA YA
+   DISEÑO IPHONE
+========================================= */
+
+.app-iphone {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background: #e9e9ee;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MARCO DEL IPHONE */
+
+.iphone-marco {
+  position: relative;
+  width: min(430px, calc((100svh - 32px) * 0.4614));
+  height: min(932px, calc(100svh - 32px));
+  padding: 7px;
+  box-sizing: border-box;
+  background: #171717;
+  border: 2px solid #858585;
+  border-radius: 55px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.25);
+}
+
+/* PANTALLA */
+
+.iphone-pantalla {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-radius: 43px;
+  background: #ffffff;
+  scrollbar-width: none;
+}
+
+.iphone-pantalla::-webkit-scrollbar {
+  display: none;
+}
+
+/* BARRA SUPERIOR */
+
+.status-bar {
+  height: 43px;
+  min-height: 43px;
+  padding: 8px 22px 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  background: white;
+  color: #171717;
+}
+
+.status-bar__hora {
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.status-bar__isla {
+  position: absolute;
+  width: 105px;
+  height: 27px;
+  left: 50%;
+  top: 5px;
+  transform: translateX(-50%);
+  background: #050505;
+  border-radius: 20px;
+}
+
+.status-bar__iconos {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 11px;
+  font-weight: bold;
+  z-index: 2;
+}
+
+/* ENCABEZADO PRINCIPAL */
+
+.home-header {
+  padding: 4px 18px 17px;
+  background: white;
+}
+
+.home-header__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-header h1 {
+  margin: 0 0 9px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.points-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  padding: 7px 13px;
+  border-radius: 25px;
+  background: linear-gradient(100deg, #f08acb, #a54a9d);
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.points-pill__icon {
+  font-size: 15px;
+}
+
+.home-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-button {
+  border: none;
+  background: transparent;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.avatar-usuario {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #e7b56d;
+  border-radius: 50%;
+  background: #ffe4b8;
+  font-size: 25px;
+}
+
+/* TARJETA DE PUNTOS */
+
+.loyalty-card {
+  margin: 0 14px;
+  padding: 17px 15px 13px;
+  border-radius: 13px;
+  background: linear-gradient(120deg, #3d0870, #79219a, #4b087b);
+  color: white;
+  box-shadow: 0 5px 15px rgba(71, 12, 113, 0.16);
+}
+
+.loyalty-card__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-height: 105px;
+}
+
+.loyalty-card__label {
+  margin: 0 0 5px;
+  font-size: 11px;
+}
+
+.loyalty-card__content h2 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.loyalty-card__content h2 span {
+  font-size: 12px;
+}
+
+.loyalty-card__text {
+  margin-top: 10px;
+  font-size: 10px;
+  color: #eee0f7;
+}
+
+.loyalty-card__gift {
+  font-size: 43px;
+  align-self: flex-start;
+}
+
+.loyalty-card__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.20);
+}
+
+.loyalty-card__bottom strong {
+  font-size: 12px;
+}
+
+.loyalty-card__bottom p {
+  margin: 4px 0 0;
+  font-size: 9px;
+  color: #eee0f7;
+}
+
+.loyalty-card__bottom button {
+  padding: 9px 17px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: #51127b;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* INDICADORES DEL CARRUSEL */
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 15px 0 18px;
+}
+
+.slider-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #dedde2;
+}
+
+.slider-dots span.activo {
+  width: 9px;
+  height: 9px;
+  border: 1px solid #481080;
+  background: white;
+}
+
+/* SECCIONES DE RESTAURANTES */
+
+.mobile-section {
+  padding: 0 18px 22px;
+}
+
+.mobile-section__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 13px;
+}
+
+.mobile-section__header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.mobile-section__header a {
+  color: #481080;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* CARRUSEL HORIZONTAL */
+
+.cards-scroll {
+  display: flex;
+  gap: 13px;
+  overflow-x: auto;
+  margin: 0 -18px;
+  padding: 0 18px 12px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.cards-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* TARJETAS */
+
+.mobile-card {
+  flex: 0 0 220px;
+  width: 220px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 11px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+  scroll-snap-align: start;
+}
+
+.mobile-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 145px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.mobile-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-card__price {
+  position: absolute;
+  top: 10px;
+  left: 9px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  background: #481080;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+.mobile-card__fav {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #f12e60;
+  font-size: 17px;
+  line-height: 1;
+  text-align: center;
+  cursor: pointer;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+.mobile-card__body {
+  padding: 9px 9px 12px;
+}
+
+.mobile-card__title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.mobile-card__title-row h3 {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #171717;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-card__rating {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: #333;
+}
+
+.mobile-card__link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #481080;
+  font-size: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* NAVEGACION INFERIOR */
+
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-shrink: 0;
+  min-height: 64px;
+  padding: 7px 5px 9px;
+  background: rgba(255, 255, 255, 0.98);
+  border-top: 1px solid #eeeeee;
+  box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.bottom-nav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 55px;
+  color: #969696;
+  text-decoration: none;
+}
+
+.bottom-nav__item span {
+  font-size: 21px;
+}
+
+.bottom-nav__item small {
+  font-size: 10px;
+}
+
+.bottom-nav__item.active {
+  color: #481080;
+  font-weight: 700;
+}
+
+/* CELULAR REAL: OCUPA TODA LA PANTALLA */
+
+@media (max-width: 600px) {
+
+  .app-iphone {
+    width: 100%;
+    min-height: 100svh;
+    padding: 0;
+    background: white;
+  }
+
+  .iphone-marco {
+    width: 100%;
+    height: 100svh;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: white;
+  }
+
+  .iphone-pantalla {
+    border-radius: 0;
+  }
+
+  .status-bar {
+    padding-top: max(8px, env(safe-area-inset-top));
+  }
+
+  .bottom-nav {
+    padding-bottom: max(9px, env(safe-area-inset-bottom));
+  }
+}
+
+/* INFORMACION DE EVENTOS */
+
+.mobile-card__meta {
+  margin: 8px 0 5px;
+  color: #777777;
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-card__schedule {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  color: #777777;
+  font-size: 9px;
+  padding-top: 3px;
+}
+
+.mobile-card__schedule span {
+  white-space: nowrap;
+}
+
+.mobile-card__body {
+  min-height: 70px;
+}
+
+/* ==========================================
+   NUEVA PANTALLA DE DETALLE - IPHONE
+========================================== */
+
+.detalle-restaurante {
+  width: 100%;
+  min-height: 100%;
+  background: #ffffff;
+  color: #24212a;
+}
+
+/* FOTOGRAFIA */
+
+.detalle-restaurante__portada {
+  position: relative;
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  background: #eee8f4;
+}
+
+.detalle-restaurante__portada img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.detalle-restaurante__volver {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.detalle-restaurante__galeria-btn {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 16px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #481080;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* CONTENIDO */
+
+.detalle-restaurante__contenido {
+  width: 100%;
+  margin: 0;
+  padding: 16px 18px 28px;
+}
+
+.detalle-restaurante__encabezado {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.detalle-restaurante__encabezado h1 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.detalle-restaurante__encabezado p {
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.detalle-restaurante__encabezado strong {
+  color: #481080;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* BOTONES SHARE Y SAVE */
+
+.detalle-restaurante__acciones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 15px 0 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.detalle-restaurante__acciones button {
+  padding: 9px 11px;
+  border: 1px solid #ded9e5;
+  border-radius: 20px;
+  background: white;
+  color: #481080;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.detalle-restaurante__acciones span {
+  font-size: 10px;
+  color: #777;
+}
+
+/* INVITADOS Y FECHA */
+
+.detalle-restaurante__selector {
+  margin-bottom: 20px;
+}
+
+.detalle-restaurante__selector label {
+  display: block;
+  margin-bottom: 11px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.detalle-restaurante__personas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detalle-restaurante__personas button {
+  width: 39px;
+  height: 39px;
+  border: 1px solid #e4e0e8;
+  border-radius: 10px;
+  background: white;
+  color: #481080;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.detalle-restaurante__personas strong {
+  font-size: 13px;
+}
+
+.detalle-restaurante__selector input {
+  width: 100%;
+  max-width: none;
+  padding: 12px;
+  border: 1px solid #ded9e5;
+  border-radius: 8px;
+  background: white;
+  color: #333;
+  font-size: 13px;
+}
+
+/* HORARIOS */
+
+.detalle-restaurante__grupo-horarios {
+  margin: 22px 0;
+}
+
+.detalle-restaurante__grupo-horarios h3 {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #24212a;
+}
+
+.detalle-restaurante__horarios {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.detalle-restaurante__horarios button {
+  min-height: 38px;
+  padding: 9px 3px;
+  border: none;
+  border-radius: 4px;
+  background: #481080;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detalle-restaurante__horarios button.seleccionado {
+  background: #eadcf7;
+  color: #481080;
+  outline: 2px solid #481080;
+}
+
+/* DESCRIPCION */
+
+.detalle-restaurante__sobre {
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #eeeeee;
+}
+
+.detalle-restaurante__sobre h3 {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.detalle-restaurante__sobre p {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* MAPA */
+
+.detalle-restaurante__mapa {
+  margin-top: 18px;
+}
+
+.detalle-restaurante__mapa iframe {
+  display: block;
+  width: 100%;
+  height: 165px;
+  border: none;
+  border-radius: 8px;
+}
+
+.detalle-restaurante__mapa a {
+  display: block;
+  padding: 15px 5px;
+  color: #481080;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* CONTINUAR */
+
+.detalle-restaurante__continuar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #481080;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detalle-restaurante__continuar:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* RESUMEN */
+
+.detalle-restaurante__resumen {
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f7f2fc;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.detalle-restaurante__resumen h3 {
+  margin-bottom: 8px;
+}
+
+/* VISOR DE FOTOGRAFIA */
+
+.detalle-restaurante__foto-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.95);
+  color: white;
+}
+
+.detalle-restaurante__foto-modal img {
+  width: 100%;
+  max-height: 65%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.detalle-restaurante__foto-modal p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.detalle-restaurante__foto-cerrar {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #481080;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* AJUSTES MOVILES */
+
+@media (max-width: 600px) {
+  .detalle-restaurante__portada {
+    height: 225px;
+  }
+
+  .detalle-restaurante__contenido {
+    padding: 16px 18px 30px;
+  }
+
+  .detalle-restaurante__horarios {
+    gap: 8px;
+  }
+}
+
+/* ==========================================
+   RESERVATION PREVIEW - DISEÑO DEFINITIVO
+   Funciona también dentro del iPhone simulado
+========================================== */
+
+.iphone-pantalla .reservation-preview {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  box-sizing: border-box !important;
+  padding: 12px 10px 18px !important;
+  background: #ffffff !important;
+  color: #24212a !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* ENCABEZADO */
+
+.iphone-pantalla .reservation-header {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 9px !important;
+  margin: 0 0 16px !important;
+  background: #ffffff !important;
+}
+
+.iphone-pantalla .reservation-header h1 {
+  color: #24212a !important;
+  font-size: 16px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  margin: 0 0 5px !important;
+}
+
+.iphone-pantalla .reservation-header p {
+  color: #777777 !important;
+  font-size: 9px !important;
+  margin: 0 !important;
+}
+
+.iphone-pantalla .reservation-back {
+  color: #24212a !important;
+  font-size: 25px !important;
+  text-decoration: none !important;
+  line-height: 1 !important;
+}
+
+/* RESUMEN DEL RESTAURANTE O EVENTO */
+
+.iphone-pantalla .reservation-summary {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 9px !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 55px !important;
+  margin: 0 0 18px !important;
+  padding: 0 0 12px !important;
+  background: #ffffff !important;
+  overflow: hidden !important;
+  border-bottom: 1px solid #eeeeee !important;
+}
+
+/* ESTA ES LA CORRECCIÓN PRINCIPAL DE LA FOTO */
+
+.iphone-pantalla .reservation-summary img {
+  display: block !important;
+  width: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  max-height: 50px !important;
+  flex: 0 0 58px !important;
+  object-fit: cover !important;
+  border-radius: 4px !important;
+}
+
+.iphone-pantalla .reservation-summary__info {
+  flex: 1 !important;
+  min-width: 0 !important;
+  color: #24212a !important;
+}
+
+.iphone-pantalla .reservation-summary__info h2 {
+  color: #24212a !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  margin: 2px 0 7px !important;
+}
+
+.iphone-pantalla .reservation-summary__info p {
+  color: #777777 !important;
+  font-size: 8px !important;
+  margin: 4px 0 !important;
+  line-height: 1.4 !important;
+}
+
+/* FORMULARIO */
+
+.iphone-pantalla .reservation-preview form {
+  display: block !important;
+  width: 100% !important;
+  background: #ffffff !important;
+}
+
+.iphone-pantalla .reservation-form-title {
+  color: #333333 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  margin-bottom: 13px !important;
+}
+
+.iphone-pantalla .reservation-field {
+  display: block !important;
+  width: 100% !important;
+  margin-bottom: 13px !important;
+}
+
+.iphone-pantalla .reservation-field label {
+  display: block !important;
+  color: #333333 !important;
+  font-size: 9px !important;
+  margin-bottom: 5px !important;
+}
+
+.iphone-pantalla .reservation-field input,
+.iphone-pantalla .reservation-field select,
+.iphone-pantalla .reservation-field textarea {
+  display: block !important;
+  width: 100% !important;
+  min-height: 27px !important;
+  padding: 7px !important;
+  box-sizing: border-box !important;
+  border: 1px solid #e8e8e8 !important;
+  border-radius: 3px !important;
+  background: #ffffff !important;
+  color: #333333 !important;
+  font-size: 9px !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.iphone-pantalla .reservation-field textarea {
+  min-height: 78px !important;
+  resize: vertical !important;
+}
+
+.iphone-pantalla .reservation-phone {
+  display: grid !important;
+  grid-template-columns: 70px 1fr !important;
+  gap: 6px !important;
+}
+
+/* TERMINOS Y CONDICIONES */
+
+.iphone-pantalla .reservation-terms {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  color: #777777 !important;
+  font-size: 8px !important;
+  line-height: 1.5 !important;
+  margin: 12px 0 !important;
+}
+
+.iphone-pantalla .reservation-terms a {
+  color: #481080 !important;
+}
+
+/* BOTON FINAL */
+
+.iphone-pantalla .reservation-proceed {
+  display: block !important;
+  width: 100% !important;
+  min-height: 36px !important;
+  margin-top: 12px !important;
+  border: none !important;
+  border-radius: 3px !important;
+  background: #481080 !important;
+  color: #ffffff !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+.iphone-pantalla .reservation-proceed:disabled {
+  background: #481080 !important;
+  opacity: 0.55 !important;
+}
+
+/* CUARTA PANTALLA - CONFIRMACION */
+
+.iphone-pantalla .confirmation-screen {
+  width: 100%;
+  min-height: 100%;
+  padding: 25px 16px;
+  background: #fff;
+  color: #24212a;
+  text-align: center;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.confirmation-icon {
+  width: 65px;
+  height: 65px;
+  margin: 15px auto;
+  border-radius: 50%;
+  background: #e9f8ee;
+  color: #24a45a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.confirmation-screen h1 {
+  color: #24212a;
+  font-size: 21px;
+  margin: 15px 0 8px;
+}
+
+.confirmation-subtitle {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.confirmation-card {
+  margin-top: 22px;
+  padding: 14px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.confirmation-card img {
+  width: 65px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  float: left;
+  margin-right: 12px;
+}
+
+.confirmation-card h2 {
+  font-size: 13px;
+  color: #24212a;
+}
+
+.confirmation-card p {
+  color: #777;
+  font-size: 10px;
+  margin: 7px 0;
+}
+
+.confirmation-details {
+  clear: both;
+  padding-top: 12px;
+}
+
+.confirmation-points {
+  margin-top: 20px;
+  padding: 20px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #481080, #8625a8);
+  color: white;
+}
+
+.confirmation-gift {
+  font-size: 38px;
+}
+
+.confirmation-points h2 {
+  color: white;
+  font-size: 17px;
+}
+
+.confirmation-points p {
+  color: white;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.confirmation-points strong {
+  display: block;
+  font-size: 25px;
+  margin-top: 12px;
+}
+
+.confirmation-points small {
+  font-size: 10px;
+}
+
+.confirmation-home {
+  display: block;
+  margin-top: 20px;
+  padding: 13px;
+  border-radius: 5px;
+  background: #481080;
+  color: white !important;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* DETALLES INFERIORES DEL RESTAURANTE */
+
+.bloque-horarios {
+  margin: 20px 0;
+}
+
+.bloque-horarios h3 {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.detalle-restaurante__horarios {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.detalle-restaurante__horarios button {
+  min-width: 0;
+  padding: 12px 3px;
+  border: 1px solid #481080;
+  border-radius: 4px;
+  background: #481080;
+  color: white;
+  font-size: 11px;
+}
+
+.detalle-restaurante__horarios button.seleccionado {
+  background: #eadcf7;
+  color: #481080;
+  border: 2px solid #481080;
+}
+
+.restaurante-informacion {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.restaurante-informacion h3 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.restaurante-informacion > p {
+  color: #666;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.restaurante-mapa {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 7px;
+  margin-bottom: 12px;
+}
+
+.restaurante-mapa iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.restaurante-contacto {
+  display: block;
+  padding: 15px 10px;
+  border-bottom: 1px solid #eee;
+  color: #481080;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+/* =====================================
+   DETALLE RESTAURANTE DENTRO DEL IPHONE
+===================================== */
+
+.iphone-pantalla--detalle {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.iphone-pantalla--detalle > .status-bar {
+  position: relative;
+  flex-shrink: 0;
+  z-index: 5;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante {
+  width: 100%;
+  flex: 1 1 auto;
+  height: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #fff;
+  color: #24212a;
+  box-sizing: border-box;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* PORTADA */
+
+.iphone-pantalla--detalle .detalle-restaurante__portada {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__portada img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__volver {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255,255,255,.9);
+  color: #24212a;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__contador {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  padding: 7px 12px;
+  background: white;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* CONTENIDO */
+
+.iphone-pantalla--detalle .detalle-restaurante__contenido {
+  padding: 14px;
+  box-sizing: border-box;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__encabezado h1 {
+  font-size: 17px;
+  margin: 4px 0 8px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__encabezado p {
+  font-size: 11px;
+  color: #777;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__encabezado strong {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* BOTONES */
+
+.iphone-pantalla--detalle .detalle-restaurante__acciones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 15px 0;
+  margin: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__acciones button {
+  padding: 9px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  color: #481080;
+  font-size: 10px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__acciones span {
+  font-size: 10px;
+}
+
+/* INVITADOS Y FECHA */
+
+.iphone-pantalla--detalle .detalle-restaurante__selector {
+  margin: 17px 0;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__selector label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__personas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__personas button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  background: white;
+  font-size: 21px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__personas strong {
+  font-size: 13px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__selector input {
+  width: 100%;
+  height: 43px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* HORARIOS */
+
+.iphone-pantalla--detalle .bloque-horarios {
+  margin: 20px 0;
+}
+
+.iphone-pantalla--detalle .bloque-horarios h3 {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__horarios {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__horarios button {
+  min-width: 0;
+  padding: 12px 3px;
+  background: #481080;
+  color: white;
+  border: 1px solid #481080;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__horarios button.seleccionado {
+  background: #eadcf7;
+  color: #481080;
+  border: 2px solid #481080;
+}
+
+/* CONTINUAR */
+
+.iphone-pantalla--detalle .detalle-restaurante__continuar {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0 20px;
+  background: #481080;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__continuar:disabled {
+  background: #ddd6e6;
+  color: white;
+}
+
+/* INFORMACION Y MAPA */
+
+.iphone-pantalla--detalle .restaurante-informacion {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.iphone-pantalla--detalle .restaurante-informacion h3 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.iphone-pantalla--detalle .restaurante-informacion > p {
+  color: #666;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.iphone-pantalla--detalle .restaurante-mapa {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 7px;
+  margin-bottom: 12px;
+}
+
+.iphone-pantalla--detalle .restaurante-mapa iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.iphone-pantalla--detalle .restaurante-contacto {
+  display: block;
+  padding: 15px 10px;
+  border-bottom: 1px solid #eee;
+  color: #481080;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+/* POSICION CORRECTA DEL BOTON RESERVA */
+
+.iphone-pantalla--detalle .detalle-restaurante__reserva {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.iphone-pantalla--detalle .detalle-restaurante__continuar {
+  position: static !important;
+  top: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  order: 0;
+  display: block;
+  width: 100%;
+  margin: 18px 0 25px;
+  flex-shrink: 0;
+}
+
+
